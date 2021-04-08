@@ -1,0 +1,1 @@
+- When running tests from the command-line, the return code is always 0, forcing us to parse the output in CI to check if the tests passed or not.
